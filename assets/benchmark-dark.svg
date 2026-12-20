@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="AntiBluff benchmark results on 500 unseen npm and PyPI packages">
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="14" fill="#0D1117" stroke="#30363D"/>
+
+  <!-- Header -->
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8B949E" letter-spacing="0.08em">BENCHMARK &#xB7; 500 UNSEEN npm &amp; PyPI PACKAGES (250 MALICIOUS &#xB7; 250 SAFE)</text>
+
+  <!-- Big stat 1: Caught -->
+  <g transform="translate(40, 68)">
+    <rect width="380" height="122" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="750" fill="#34D399" letter-spacing="-0.03em">249<tspan fill="#6E7681" font-size="26" font-weight="500"> / 250</tspan></text>
+    <text x="24" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF3">Malicious packages caught (99.6%)</text>
+    <!-- Progress bar -->
+    <rect x="24" y="96" width="332" height="10" rx="5" fill="#21262D"/>
+    <rect x="24" y="96" width="330" height="10" rx="5" fill="#34D399"/>
+  </g>
+
+  <!-- Stat 2: Missed -->
+  <g transform="translate(444, 68)">
+    <rect width="340" height="122" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="750" fill="#F0F6FC" letter-spacing="-0.03em">1<tspan fill="#6E7681" font-size="22" font-weight="500"> / 250</tspan></text>
+    <text x="24" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF3">Malicious package missed (0.4%)</text>
+    <rect x="24" y="96" width="292" height="10" rx="5" fill="#21262D"/>
+    <rect x="24" y="96" width="6" height="10" rx="3" fill="#F59E0B"/>
+  </g>
+
+  <!-- Stat 3: False positives -->
+  <g transform="translate(808, 68)">
+    <rect width="352" height="122" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="750" fill="#F0F6FC" letter-spacing="-0.03em">2<tspan fill="#6E7681" font-size="22" font-weight="500"> / 250</tspan></text>
+    <text x="24" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF3">Safe packages flagged (0.8% FP)</text>
+    <rect x="24" y="96" width="304" height="10" rx="5" fill="#21262D"/>
+    <rect x="24" y="96" width="8" height="10" rx="4" fill="#58A6FF"/>
+  </g>
+</svg>
